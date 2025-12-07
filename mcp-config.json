@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "mysql": {
+      "command": "mcp-mysql-server.exe",
+      "args": [
+        "-mode",
+        "stdio",
+        "-dsn",
+        "root:password@tcp(localhost:3306)/your_database"
+      ],
+      "env": {
+        "MYSQL_DSN": "root:password@tcp(localhost:3306)/your_database"
+      }
+    }
+  }
+}
